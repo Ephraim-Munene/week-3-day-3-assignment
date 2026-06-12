@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GitHub Profile Viewer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="search-box">
+        <h2>GitHub Profile Viewer</h2>
+        
+        <input type="text" id="usernameInput" placeholder="Type a username (e.g., torvalds)">
+        <button id="searchBtn">Search</button>
+        
+        <button id="clearCacheBtn" class="clear-btn">Clear Cache</button>
+        
+        <p id="loadingText" class="hidden">Searching for user...</p>
+        <p id="cacheIndicator" class="hidden cache-msg">⚡ Loaded from local cache (Less than 5 mins old)</p>
+        <p id="errorText" class="hidden errorText"></p>
+        
+        <div id="profileContainer"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
